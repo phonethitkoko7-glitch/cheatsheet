@@ -16,7 +16,7 @@ public class DBConnection {
 			
 			
 			con=DriverManager.getConnection(db,user,password);
-			System.out.println("Database connection is Ok....");
+			
 			
 		}catch(ClassNotFoundException e) {
 			System.out.println("Jdbc Driver not found");
